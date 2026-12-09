@@ -1,0 +1,15 @@
+{
+	"slug": "inventions",
+	"name": "Inventions",
+	"version": "1.0.0",
+	"blurb": "Product ideas, including a watch face built on the Feelings Wheel and a ring that pops open to reveal a tiny red flag.",
+	"repo": "wolfwdavid/ck-inventions",
+	"live": "https://wolfwdavid.github.io/ck-inventions/",
+	"data": {
+		"kind": "collection",
+		"notes": 2,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
